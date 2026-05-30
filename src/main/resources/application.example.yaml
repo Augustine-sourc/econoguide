@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: hackthonPractice
+  datasource:
+    password: YOUR_DB_PASSWORD
+    url: jdbc:mysql://localhost:3306/hackthonPractice?createDatabaseIfNotExist=true
+    username: YOUR_DB_USERNAME
+  jpa:
+    show-sql: true
+
+jwt:
+  secret: YOUR_JWT_SECRET_KEY_MIN_32_CHARS
+
+groq:
+  api:
+    key: YOUR_GROQ_API_KEY
+
+elevenlabs:
+  api:
+    key: YOUR_ELEVENLABS_API_KEY
+  voice:
+    id: YOUR_ELEVENLABS_VOICE_ID
